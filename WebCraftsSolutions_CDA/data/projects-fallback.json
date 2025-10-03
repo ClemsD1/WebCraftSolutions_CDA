@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1,
+        "title": "Site e-commerce - Mode",
+        "client": "Boutique X",
+        "image": "https://via.placeholder.com/600x400?text=E-commerce",
+        "technologies": [
+            "HTML",
+            "CSS",
+            "JS"
+        ],
+        "description": "Vitrine et boutique en ligne pour une marque de mode.",
+        "features": [
+            "Catalogue produits",
+            "Panier",
+            "Paiement simulé"
+        ]
+    },
+    {
+        "id": 2,
+        "title": "Dashboard Analytics",
+        "client": "StartUp Y",
+        "image": "https://via.placeholder.com/600x400?text=Dashboard",
+        "technologies": [
+            "React",
+            "CSS"
+        ],
+        "description": "Interface d'analyse temps réel.",
+        "features": [
+            "Graphiques",
+            "Filtres dynamiques",
+            "Export CSV"
+        ]
+    },
+    {
+        "id": 3,
+        "title": "Blog personnel",
+        "client": "Auteur Z",
+        "image": "https://via.placeholder.com/600x400?text=Blog",
+        "technologies": [
+            "Vue",
+            "HTML"
+        ],
+        "description": "Blog optimisé pour la lecture et le SEO.",
+        "features": [
+            "Gestion articles",
+            "Commentaires",
+            "Recherche"
+        ]
+    }
+]
